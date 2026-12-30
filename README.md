@@ -1,13 +1,21 @@
 # Excel Combiner
 
-Combine multiple Excel workbooks into one consolidated workbook using Python, pandas and Streamlit.
+[![Tests](https://github.com/Mariyalaraghubhavesh1/Excel-Combiner/actions/workflows/tests.yml/badge.svg)](https://github.com/Mariyalaraghubhavesh1/Excel-Combiner/actions/workflows/tests.yml) · [Live app](https://excel-combiner-tspj.onrender.com) · [MIT License](LICENSE)
+
+Combine multiple Excel workbooks into one consolidated workbook using Python, pandas, and Streamlit.
 
 ## Features
 - Upload multiple .xlsx files
 - Combine sheets by matching column names
-- Add a source_file column for traceability
+- Add a `source_file` column for traceability
 - Export a combined workbook and a summary of input files
-- Clear validation for empty or incompatible uploads
+- Validate empty or incompatible uploads
+
+## Live demo
+
+**[Open Excel Combiner](https://excel-combiner-tspj.onrender.com)**
+
+The public demo runs on Render's free instance and may take a short time to wake after inactivity. Use non-sensitive sample workbooks.
 
 ## Run locally
 ```bash
@@ -20,17 +28,14 @@ streamlit run app.py
 
 ## Tests
 ```bash
-pytest -q
+python -m pytest -q
 ```
 
 ## Screenshots
-Add genuine screenshots captured from the running app to `screenshots/`.
-
-## Deployment
-A Render Blueprint is included. Review the configuration and approve deployment in your Render account before publishing.
+See [screenshots/README.md](screenshots/README.md) for genuine capture guidance.
 
 ## Stack
 Python · pandas · openpyxl · Streamlit · pytest
 
 ## License
-MIT
+Distributed under the [MIT License](LICENSE).
