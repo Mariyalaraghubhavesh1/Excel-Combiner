@@ -1,0 +1,1 @@
+Add genuine screenshots captured from the running app here. Suggested: uploaded files, combined row summary, and workbook download.
